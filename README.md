@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I’m Pavan Chhalani<br>👀 I’m interested in Building helpful software.<br>🌱 I have graduated from The University of Edinburgh<br>🔭 I’m currently working at Dayshape<br><br>
+👋 Hi, I’m Pavan Chhalani<br>👀 I’m interested in Building helpful software.<br>🌱 I have graduated from The University of Edinburgh<br>🔭 I’m currently working at Amazon<br><br>
 
 
 ## 🌐 Socials:
